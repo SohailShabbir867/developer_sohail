@@ -93,7 +93,7 @@ const Navbar = ({ isMenuOpen, setIsMenuOpen }) => {
               className="text-lg font-extrabold tracking-tight text-accent transition-all duration-300 group-hover:text-shimmer"
               style={{ display: "inline-block" }}
             >
-              DEVELOPER SOHAIL
+              DEV ALI
             </motion.span>
             {/* Underline slide */}
             <span className="absolute -bottom-1 left-0 h-[2px] w-0 bg-gradient-to-r from-accent to-accent-light rounded-full group-hover:w-full transition-all duration-400" />
