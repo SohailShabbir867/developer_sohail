@@ -312,7 +312,7 @@ const Home = () => {
               <img
                 src={Profile}
                 alt="Ali Shair - Professional Full Stack MERN Developer and TypeScript Model Context Protocol MCP Server Engineer"
-                title="Ali Shair | Developer Ali"
+                title="Ali Shair | Dev Ali"
                 width={430}
                 height={430}
                 fetchPriority="high"
