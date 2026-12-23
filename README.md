@@ -1,7 +1,7 @@
 <div align="center">
 
 <!-- Capsule Render Header -->
-![Header](https://capsule-render.vercel.app/api?type=waving&color=0:0A0F1E,40:0D2137,100:0A3D62&height=220&section=header&text=Sohail%20Shabbir&fontSize=65&fontColor=FFFFFF&fontAlignY=40&fontAlign=50&desc=Full%20Stack%20MERN%20Developer%20%7C%20Problem%20Solver%20%7C%20Open%20Source%20Contributor&descAlignY=60&descSize=17&animation=fadeIn)
+![Header](https://capsule-render.vercel.app/api?type=waving&color=0:0A0F1E,40:0D2137,100:0A3D62&height=220&section=header&text=Ali%20Shair&fontSize=65&fontColor=FFFFFF&fontAlignY=40&fontAlign=50&desc=Full%20Stack%20MERN%20Developer%20%7C%20Problem%20Solver%20%7C%20Open%20Source%20Contributor&descAlignY=60&descSize=17&animation=fadeIn)
 
 <br/>
 
@@ -31,7 +31,7 @@
     <img src="https://img.shields.io/badge/Portfolio-38BDF8?style=for-the-badge&logo=vercel&logoColor=black" />
   </a>
   &nbsp;
-  <a href="mailto:sohailshabbir2005@gmail.com">
+  <a href="mailto:alisherghallu0@gmail.com">
     <img src="https://img.shields.io/badge/Gmail-EA4335?style=for-the-badge&logo=gmail&logoColor=white" />
   </a>
   &nbsp;
@@ -51,7 +51,7 @@
 <img align="right" width="360" src="https://media.giphy.com/media/qgQUggAC3Pfv687qPC/giphy.gif" />
 
 ```yaml
-👤  Name       :  Sohail Shabbir
+👤  Name       :  Ali Shair
 📍  Location   :  Bahawalpur, Pakistan 🇵🇰
 🎓  Education  :  BS Software Engineering
                   The Islamia University of Bahawalpur
@@ -200,9 +200,9 @@
 <br/>
 
 [![GitHub](https://img.shields.io/badge/GitHub-SohailShabbir867-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/SohailShabbir867)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Sohail%20Shabbir-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/sohail-shabbir-546a12375)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Ali%20Shair-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/sohail-shabbir-546a12375)
 [![Portfolio](https://img.shields.io/badge/Portfolio-deveolpersohail.online-38BDF8?style=for-the-badge&logo=vercel&logoColor=black)](https://deveolpersohail.online)
-[![Email](https://img.shields.io/badge/Email-sohailshabbir2005@gmail.com-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:sohailshabbir2005@gmail.com)
+[![Email](https://img.shields.io/badge/Email-alisherghallu0@gmail.com-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:alisherghallu0@gmail.com)
 [![WhatsApp](https://img.shields.io/badge/WhatsApp-%2B92%20329%20172%209925-25D366?style=for-the-badge&logo=whatsapp&logoColor=white)](https://wa.me/923291729925)
 
 <br/>

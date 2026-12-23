@@ -81,8 +81,8 @@ const Contact = () => {
   };
 
   const contactInfo = [
-    { icon: <Mail className="w-5 h-5" />,   label: "Email",    value: "sohailshabbir2005@gmail.com" },
-    { icon: <Phone className="w-5 h-5" />,  label: "Phone",    value: "+92 329 1729925" },
+    { icon: <Mail className="w-5 h-5" />,   label: "Email",    value: "alisherghallu0@gmail.com" },
+    { icon: <Phone className="w-5 h-5" />,  label: "Phone",    value: "03000897873" },
     { icon: <MapPin className="w-5 h-5" />, label: "Location", value: "Rahim Yar Khan, Pakistan" },
   ];
 
@@ -91,7 +91,7 @@ const Contact = () => {
     { icon: <FaLinkedin size={20} />,  href: "https://www.linkedin.com/in/sohail-shabbir-546a12375/", label: "LinkedIn" },
     { icon: <FaFacebook size={20} />,  href: "https://web.facebook.com/sohail.shabbir.268226",  label: "Facebook" },
     { icon: <FaInstagram size={20} />, href: SOCIAL_LINKS.instagram,                             label: "Instagram" },
-    { icon: <FaEnvelope size={20} />,  href: "mailto:sohailshabbir2005@gmail.com",               label: "Email" },
+    { icon: <FaEnvelope size={20} />,  href: "mailto:alisherghallu0@gmail.com",               label: "Email" },
     { icon: <FaTiktok size={20} />,    href: SOCIAL_LINKS.tiktok,                                label: "TikTok" },
   ];
 

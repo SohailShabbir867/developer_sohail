@@ -3,9 +3,9 @@ import Profile from "../assets/profile.webp";
 import { FadeLeft, FadeRight } from "../animations/MotionWrappers";
 
 const infoItems = [
-  { label: "Name",    value: "Sohail Shabbir" },
-  { label: "Email",   value: "sohailshabbir2005@gmail.com" },
-  { label: "Phone",   value: "+92 329 1729925" },
+  { label: "Name",    value: "Ali Shair" },
+  { label: "Email",   value: "alisherghallu0@gmail.com" },
+  { label: "Phone",   value: "03000897873" },
   { label: "Country", value: "Pakistan" },
   { label: "City",    value: "Rahim Yar Khan" },
 ];
@@ -27,8 +27,8 @@ const Intro = () => {
           <div className="w-[220px] h-[290px] md:w-[240px] md:h-[320px] lg:w-[260px] lg:h-[360px] rounded-2xl overflow-hidden border border-dark-300 group-hover:border-accent/40 transition-all duration-500 shadow-2xl shadow-black/50 relative">
             <img
               src={Profile}
-              alt="Sohail Shabbir - MERN Developer and TypeScript Model Context Protocol Engineer"
-              title="Sohail Shabbir Profile"
+              alt="Ali Shair - MERN Developer and TypeScript Model Context Protocol Engineer"
+              title="Ali Shair Profile"
               width={300}
               height={420}
               loading="lazy"
