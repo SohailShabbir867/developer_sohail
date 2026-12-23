@@ -7,13 +7,13 @@ export const SOCIAL_LINKS = {
     facebook: "https://www.facebook.com/share/1aeJrN99UA/",
     instagram: "https://www.instagram.com/sohailshabbir04",
     tiktok: "https://www.tiktok.com/@sohail.shabeer4",
-    email: "mailto:sohailshabbir2005@gmail.com",
+    email: "mailto:alisherghallu0@gmail.com",
 };
 
 export const SITE_DATA = {
-    name: "Sohail Shabbir",
-    email: "sohailshabbir2005@gmail.com",
-    phone: "+92 329 1729925",
+    name: "Ali Shair",
+    email: "alisherghallu0@gmail.com",
+    phone: "03000897873",
     location: "Rahim Yar Khan, Pakistan",
     domain: "https://deveolpersohail.online",
 };

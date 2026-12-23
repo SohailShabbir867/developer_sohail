@@ -183,7 +183,7 @@ const Home = () => {
               className="mb-2 text-3xl font-extrabold text-white md:text-4xl lg:text-5xl"
               style={{ perspective: "600px" }}
             >
-              <LetterReveal text="Sohail Shabbir" className="" />
+              <LetterReveal text="Ali Shair" className="" />
             </motion.h1>
 
             <motion.h2
@@ -311,8 +311,8 @@ const Home = () => {
               {/* Profile image */}
               <img
                 src={Profile}
-                alt="Sohail Shabbir - Professional Full Stack MERN Developer and TypeScript Model Context Protocol MCP Server Engineer"
-                title="Sohail Shabbir | Developer Sohail"
+                alt="Ali Shair - Professional Full Stack MERN Developer and TypeScript Model Context Protocol MCP Server Engineer"
+                title="Ali Shair | Dev Ali"
                 width={430}
                 height={430}
                 fetchPriority="high"

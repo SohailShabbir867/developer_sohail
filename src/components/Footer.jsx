@@ -96,7 +96,7 @@ const Footer = () => {
         transition={{ delay: 0.4 }}
         className="mt-8 text-xs text-center text-gray-600"
       >
-        &copy; {new Date().getFullYear()} Sohail Shabbir. All rights reserved.
+        &copy; {new Date().getFullYear()} Ali Shair. All rights reserved.
         <span className="mx-2 text-accent/40">•</span>
         Built with <span className="text-accent">❤</span> using React & Framer Motion
       </motion.div>
