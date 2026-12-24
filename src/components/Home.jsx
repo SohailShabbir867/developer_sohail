@@ -1,7 +1,6 @@
 import { useEffect, useState } from "react";
 import { motion } from "framer-motion";
 import { FaGithub, FaLinkedin, FaFacebook, FaInstagram } from "react-icons/fa";
-import Profile from "../assets/profile.webp";
 import { SOCIAL_LINKS } from "../data/constants";
 import Hero3DLazy from "./Hero3DLazy";
 
@@ -162,11 +161,9 @@ const Home = () => {
       <div className="absolute -top-40 -right-40 w-[600px] h-[600px] bg-accent/8 rounded-full blur-[140px] animate-glow-pulse pointer-events-none" />
       <div className="absolute bottom-0 left-0 w-[400px] h-[400px] bg-accent/4 rounded-full blur-[120px] pointer-events-none" />
 
-      <div className="relative z-10 w-full px-6 mx-auto max-w-7xl lg:px-8">
-        <div className="grid items-center grid-cols-1 gap-12 lg:grid-cols-2 lg:gap-20">
-
-          {/* ── Left Content ── */}
-          <div className="order-2 lg:order-1">
+      <div className="relative z-10 w-full px-6 mx-auto max-w-5xl lg:px-8">
+        <div className="grid w-full grid-cols-1 items-center">
+          <div className="w-full max-w-3xl">
             <motion.p
               initial={{ opacity: 0, x: -20 }}
               animate={{ opacity: 1, x: 0 }}
@@ -294,37 +291,6 @@ const Home = () => {
               ))}
             </motion.div>
           </div>
-
-          {/* ── Right — Profile Image ── */}
-          <motion.div
-            initial={{ opacity: 0, scale: 0.85 }}
-            animate={{ opacity: 1, scale: 1 }}
-            transition={{ duration: 0.8, delay: 0.4, type: "spring", stiffness: 120, damping: 18 }}
-            className="relative flex items-end justify-center order-1 lg:order-2 scale-90 lg:scale-100"
-          >
-            <div className="relative group">
-              {/* Dark circle behind person (matching reference layout) */}
-              <div className="w-[240px] h-[240px] sm:w-[280px] sm:h-[280px] md:w-[330px] md:h-[330px] lg:w-[370px] lg:h-[370px] rounded-full bg-[#181818] absolute bottom-0 left-1/2 -translate-x-1/2 border border-white/5 shadow-2xl">
-                <div className="absolute inset-0 rounded-full bg-gradient-to-b from-white/[0.03] to-transparent pointer-events-none" />
-              </div>
-
-              {/* Profile image */}
-              <img
-                src={Profile}
-                alt="Ali Shair - Professional Full Stack MERN Developer and TypeScript Model Context Protocol MCP Server Engineer"
-                title="Ali Shair | Dev Ali"
-                width={430}
-                height={430}
-                fetchPriority="high"
-                decoding="sync"
-                className="relative z-10 w-[240px] sm:w-[280px] md:w-[330px] lg:w-[370px] h-auto object-contain brightness-105 contrast-110 saturate-[0.85] group-hover:scale-[1.02] transition-transform duration-500 drop-shadow-[0_15px_40px_rgba(0,0,0,0.8)]"
-              />
-
-              {/* Bottom fade blend */}
-              <div className="absolute bottom-0 left-0 right-0 z-20 h-16 bg-gradient-to-t from-dark to-transparent" />
-            </div>
-          </motion.div>
-
         </div>
       </div>
 
