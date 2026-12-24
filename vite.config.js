@@ -1,6 +1,8 @@
 import { defineConfig } from 'vite'
 import react from '@vitejs/plugin-react'
 
+const base = './'
+
 // Plugin to preload the hero image (LCP element)
 function preloadHeroImage() {
   return {
@@ -13,7 +15,7 @@ function preloadHeroImage() {
         // Inject a preload link right after <meta charset>
         return html.replace(
           '<meta charset="UTF-8" />',
-          `<meta charset="UTF-8" />\n    <link rel="preload" as="image" type="image/webp" href="/${profileAsset}" fetchpriority="high" />`
+          `<meta charset="UTF-8" />\n    <link rel="preload" as="image" type="image/webp" href="${base}${profileAsset}" fetchpriority="high" />`
         )
       }
       return html
@@ -25,7 +27,7 @@ function preloadHeroImage() {
 // https://vite.dev/config/
 export default defineConfig({
   plugins: [react(), preloadHeroImage()],
-  base: '/',
+  base,
   build: {
     // Split vendor chunks for better caching
     rollupOptions: {
